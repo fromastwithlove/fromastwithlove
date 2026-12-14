@@ -3,14 +3,14 @@ annotated-doc==0.0.7
 annotated-types==0.8.0
 dnspython==2.9.2
 email-validator==2.4.0
-idna==3.21
+idna==3.22
 Jinja2==3.1.6
 Markdown==3.11.4
 markdown-it-py==4.3.0
 MarkupSafe==3.0.4
 mdurl==0.1.2
 packaging==26.4
-phonenumbers==9.0.44
+phonenumbers==9.0.45
 pydantic==2.14.4
 pydantic-extra-types==2.11.1
 pydantic_core==2.50.5

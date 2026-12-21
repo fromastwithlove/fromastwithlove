@@ -6,7 +6,7 @@ email-validator==2.4.0
 idna==3.22
 Jinja2==3.1.6
 Markdown==3.11.4
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
 MarkupSafe==3.0.4
 mdurl==0.1.2
 packaging==26.4
@@ -20,7 +20,7 @@ rendercv-fonts==0.5.1
 rich==15.0.0
 ruamel.yaml==0.19.1
 shellingham==1.5.4
-typer==0.29.3
+typer==0.29.4
 typing-inspection==0.4.5
 typing_extensions==4.16.0
 typst==0.15.2
